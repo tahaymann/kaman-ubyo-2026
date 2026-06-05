@@ -1,0 +1,8 @@
+# Local tooling & private data — never publish
+.claude/
+.remember/
+.ruff_cache/
+.vscode/
+n8n/
+.DS_Store
+*.local
